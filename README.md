@@ -111,8 +111,6 @@ Run `Extra_Credit.exe` (isolated project; leaves `Problem2_BestFitCircle` untouc
 - **Win32 only:** Targets 32-bit `Win32` to match the supplied `glut32.lib` and `glut32.dll` (`x64` is not supported without a 64-bit GLUT library).
 - **Integer draw-time rounding:** `Canvas::drawCircle()` accepts `GLint` center and `GLuint` radius, so `double` centers and radii are rounded only at draw time.
 - **Small circles:** Very small circles (e.g., `r < spacing`) snap to only a few grid points, and `r ≈ 0` returns an empty selection.
-- **Minimum window size:** Because `MIN_GRID_SPACING = 14.0` px, shrinking the window below `~270 × 270` px causes the 20 × 20 grid to extend beyond the window margins.
+- **Minimum window size:** Because `MIN_GRID_SPACING = 14.0` px, shrinking the window below `~266 × 266` px causes the 20 × 20 grid to extend beyond the window.
 - **Resize behavior:** In Problem 1, resizing the window clears any drawn circle and its highlighted points so stale pixel-space circles do not misalign with the relocated grid.
 - **Algebraic circle bias & ellipse minimum:** Kåsa's algebraic circle fit is slightly biased toward smaller radii on short noisy arcs; `EllipseFitter` requires at least 5 non-degenerate points.
-#   A r t i c u l u s _ C p p _ A s s i g n m e n t  
- 

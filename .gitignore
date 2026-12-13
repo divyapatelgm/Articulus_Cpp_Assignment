@@ -1,0 +1,17 @@
+# Visual Studio & build artifacts
+Debug/
+Release/
+x64/
+Win32/
+.vs/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.tlog
+*.idb
+*.user
+*.suo
+
+# Large demo video (>100 MB GitHub limit; kept locally for ZIP submission)
+Documentation/Screenshots/Demo_Video.mp4
